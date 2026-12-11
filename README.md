@@ -6,8 +6,9 @@ This repository contains the official Jupyter Notebooks for the **LightBASNeSt: 
 
 ```text
 ├── codes/
-│   ├── BlckGrm_D1.ipynb       # Dataset1 results
-│   ├── BlckGrm_D2.ipynb       # Dataset2 results
+│   ├── BlackGram_D1_code.ipynb       # Dataset1 results
+│   ├── BlackGram_D2_code.ipynb       # Dataset2 results
+|   ├── Lightbasnest.py               # Proposed Model Code
 └── README.md                  # Project documentation
 ```
 
